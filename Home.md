@@ -27,3 +27,8 @@ The dog1-lom VM on pig should be good to go -- try running the tests as shown by
 * Where linux does its checks: https://elixir.bootlin.com/linux/v4.8.12/source/fs/namei.c#L468
 * Strata's inode definition (at least one of them): https://github.com/williewillus/strata/blob/master/libfs/src/filesystem/shared.h#L199
 * Strata permission checks (or lack thereof): https://github.com/williewillus/strata/blob/master/libfs/src/posix/posix_interface.c#L120
+
+Symbolic Links in Linux:
+"On Linux, the permissions of a symbolic link are not used in any
+       operations; the permissions are always 0777 (read, write, and execute
+       for all user categories), and can't be changed" (from Man page)
